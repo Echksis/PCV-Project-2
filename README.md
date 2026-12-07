@@ -1,7 +1,7 @@
 # Stereo Vision Measurement System
 
 ## Demo Video
-[https://github.com/Echksis/PCV-Project-2/issues/1#issue-6846710535](https://github.com/Echksis/PCV-Project-2/issues/1)
+[[https://github.com/Echksis/PCV-Project-2/issues/1#issue-6846710535](https://github.com/Echksis/PCV-Project-2/issues/1)](https://github.com/Echksis/PCV-Project-2/issues/1)
 
 Program ini mengukur tinggi subjek dan dimensi objek dari dua video stereo dengan OpenCV dan NumPy.
 
