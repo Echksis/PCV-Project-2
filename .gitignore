@@ -1,0 +1,29 @@
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# IDE and editor
+.idea/
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Recorded videos
+recordings/**/*.avi
+recordings/**/*.mp4
+
+# Backup archives
+*.zip
+
+# Temporary files
+*.tmp
+*.log

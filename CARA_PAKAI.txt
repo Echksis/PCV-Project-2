@@ -1,0 +1,19 @@
+PERBAIKAN MENU 4
+
+1. Ekstrak ZIP ini.
+2. Salin measurement.py ke folder utama proyek stereo_vision_project.
+3. Timpa measurement.py yang lama.
+4. Jalankan: python main.py
+5. Pilih Menu 4.
+6. Pilih opsi 2 (gunakan video yang sudah direkam).
+7. Masukkan path video kiri dan kanan yang sudah ada.
+8. Program otomatis mengambil frame tengah, tidak perlu menunggu video berjalan
+   dan tidak perlu menekan P.
+9. Pada jendela gambar, tekan tombol apa saja untuk lanjut. Pilih ROI orang
+   (kepala sampai kaki), lalu pilih ROI benda, tekan Enter untuk konfirmasi.
+
+Catatan:
+- ZIP perbaikan ini hanya berisi kode, tidak berisi video.
+- File stereo_calibration.npz lama tetap digunakan.
+- Resolusi video harus sama dengan resolusi kalibrasi.
+- Program mengukur berdasarkan ROI yang dipilih dan disparity stereo OpenCV.

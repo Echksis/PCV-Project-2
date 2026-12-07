@@ -1,0 +1,2 @@
+﻿frame,timestamp_s,subject_visible_height_cm,subject_correction_cm,subject_height_cm,object_width_cm,object_height_cm,subject_median_depth_cm,object_median_depth_cm,subject_median_disparity_px,object_median_disparity_px,subject_valid_points,object_valid_points
+449,14.967,151.57,20.00,171.57,28.61,26.87,278.24,250.23,-25.12,-27.94,27725,5485

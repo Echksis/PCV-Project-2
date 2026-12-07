@@ -1,0 +1,42 @@
+PERBAIKAN STEREO VISION - VERSI 2
+
+Penyebab utama hasil ukuran membesar:
+1. Disparity pada pasangan kamera ini NEGATIF (x_kiri - x_kanan < 0).
+2. Matcher sebelumnya mencari disparity positif, sehingga sebagian besar titik yang dipakai
+   merupakan pasangan piksel yang salah.
+3. Kalibrasi lama juga kurang stabil. Saya hitung ulang dari 26 pasangan gambar chessboard
+   valid yang sudah ada di calibration_data (tidak perlu merekam ulang).
+
+Validasi ulang kalibrasi:
+- Pasangan chessboard yang dipakai: 26
+- Reprojection RMS kamera kiri: 0.183 px
+- Reprojection RMS kamera kanan: 0.161 px
+- Stereo RMS: 0.604 px
+- Baseline hasil: 10.854 cm (target fisik sekitar 11 cm)
+- Rata-rata error vertikal epipolar setelah rectification: sekitar 0.5 px
+
+Validasi pada frame tengah video pengukuran yang sudah ada, dengan ROI manual rapat
+yang mencakup orang dan papan:
+- Estimasi tinggi orang setelah koreksi 20 cm: sekitar 171.5 cm
+- Lebar papan: sekitar 28.7 cm
+- Tinggi papan: sekitar 26.9 cm
+
+Nilai uji di atas adalah hasil validasi internal pada satu frame dan ROI yang dipilih
+secara perkiraan. Hasil akhir dapat sedikit berbeda sesuai ROI yang dipilih pengguna.
+
+CARA PAKAI:
+1. Ekstrak ZIP ini (rekaman lama dan folder proyek tetap disertakan).
+2. Buka folder stereo_vision_project.
+3. Jalankan: python main.py
+4. Pilih Menu 4, opsi 2, lalu gunakan video measurement yang sudah ada.
+5. Pilih ROI orang hanya pada tubuh yang terlihat, dari puncak kepala sampai batas tubuh
+   bawah yang terekam. Jangan menyertakan background di sisi kiri/kanan.
+6. Pilih ROI papan pada batas luar papan saja, jangan sertakan tangan atau background.
+
+PENTING:
+- Tidak perlu merekam ulang video.
+- Tidak perlu menjalankan Menu 2 lagi; file kalibrasi yang sudah diperbaiki disertakan.
+- Jangan hanya mengganti measurement.py. Timpa juga disparity.py, main.py, evaluation.py,
+  serta kedua file kalibrasi dalam folder config.
+- Koreksi tinggi 20 cm adalah estimasi bagian tubuh yang tidak terekam, bukan hasil
+  pengukuran stereo langsung.
